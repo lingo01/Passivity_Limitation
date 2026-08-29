@@ -4,7 +4,7 @@ Data and code of the article "Relative-Degree 'Wall' Restricts Passivity-Based S
 
 This source code repository accompanies the following paper:
 
-> X. Peng, Z. Li, X. Ru, X. Chen, and F. Liu, "Relative-Degree 'Wall' Restricts Passivity-Based Stability Analysis in Inverter-Dominant Grids," 2026.
+> X. Peng, Z. Li, X. Ru, X. Chen, and F. Liu, "Relative-Degree 'Wall' Restricts Passivity-Based Stability Analysis in Inverter-Dominant Grids," *IEEE Transactions on Power Systems*, 2026.
 
 The full paper and the source code can be found at: https://github.com/lingo01/Passivity_Limitation
 
